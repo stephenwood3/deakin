@@ -1,0 +1,625 @@
+/* === MAIN.CSS – COMBINED STYLES FOR HOME + STANDARDS === */
+
+/*************** BASE LAYOUT ***************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Calibri', 'Segoe UI', Tahoma, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+body, p {
+  line-height: 1.6;
+}
+
+/*************** GLOBAL TYPOGRAPHY SPACING ***************/
+h1, h2, h3, p, ul, ol {
+  margin-bottom: 1.5rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+/*************** UTILITY CLASSES ***************/
+.section {
+  margin-bottom: 3rem;
+}
+
+.grid, .flex {
+  gap: 1.5rem;
+}
+
+input, textarea, select, button {
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+}
+
+
+
+/*************** HEADER ***************/
+header {
+  background: linear-gradient(135deg, #e6f4f1 0%, #d1ecf2 100%);
+  padding: 2.5rem 0 0rem;
+  border-bottom: 2px solid #aacfd1;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+header .content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  text-align: left;
+}
+
+header h1 {
+  font-family: 'Calibri', 'Segoe UI', Tahoma, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1f2e35;
+  margin-bottom: 0.4rem;
+  line-height: 1.2;
+}
+
+header .subtitle {
+  font-family: 'Calibri', 'Segoe UI', Tahoma, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #2e4b52;
+  line-height: 1.6;
+  max-width: 720px;
+}
+
+/*************** MAIN CONTENT ***************/
+.content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  margin-top: 2rem;
+  color: #2c3e50;
+  font-size: 1.3rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+ul, ol {
+  margin-left: 2rem;
+  margin-bottom: 1rem;
+}
+
+ul, ol {
+  margin-left: 2rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+
+/*************** STANDARDS SECTION ***************/
+#aitsl-standards h2, #artefacts h2 {
+  font-size: 1.5rem;
+  margin: 2rem 0 1rem;
+  color: #2c3e50;
+}
+
+.standards-group h3 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  color: #58bdaf;
+}
+
+.standards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.grid, .flex {
+  gap: 1.5rem;
+}
+
+
+.standard-tile {
+  flex: 1 1 calc(33.333% - 1rem);
+  padding: 1.2rem;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  border: 2px solid transparent;
+}
+
+.standard-tile:hover {
+  transform: translateY(-3px);
+  border-color: #58bdaf;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.tile-knowledge {
+  background-color: #d7f8f5;
+  color: #064e48;
+}
+
+.tile-practice {
+  background-color: #eee9fc;
+  color: #453978;
+}
+
+.tile-engagement {
+  background-color: #e3efff;
+  color: #1b3e6b;
+}
+
+.tile-artefact {
+  background-color: #fdf3e7;
+  color: #7c4c00;
+}
+
+/*************** STANDARDS TABLE ***************/
+table.standards-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid #ccc;
+  margin-bottom: 2rem;
+}
+
+.standards-table th,
+.standards-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: left;
+}
+
+.standards-table th {
+  background-color: #f2f6f7;
+  color: #2c3e50;
+}
+
+/*************** BUTTONS ***************/
+button.toggle-artefact {
+  margin-top: 1rem;
+  display: inline-block;
+  background-color: #003366;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.95rem;
+  transition: background 0.3s ease;
+}
+
+button.toggle-artefact:hover {
+  background-color: #005199;
+}
+
+
+/*************** BACKLINK ***************/
+.back-link {
+  margin-top: 2rem;
+}
+
+.back-link a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.back-link a:hover {
+  color: #58bdaf;
+}
+
+/*************** FOOTER ***************/
+footer {
+  background: linear-gradient(135deg, #d1ecf2 0%, #e6f4f1 100%);
+  color: #2e4b52;
+  padding: 1.2rem 0;
+  text-align: center;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.04);
+  border-top: 2px solid #aacfd1;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.footer-container p {
+  font-size: 0.95rem;
+  font-weight: 400;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  line-height: 1.6;
+}
+
+.footer-divider {
+  color: #6c8b90;
+}
+
+.footer-container a {
+  color: #2e4b52;
+  text-decoration: none;
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+
+.footer-container a:hover {
+  color: #58bdaf;
+  text-decoration: underline;
+}
+
+/*************** RESPONSIVE DESIGN ***************/
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .standards-grid {
+    flex-direction: column;
+  }
+
+  .standard-tile {
+    flex: 1 1 100%;
+  }
+
+  table.standards-table th,
+  table.standards-table td {
+    display: block;
+    width: 100%;
+  }
+
+  table.standards-table tr {
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  table.standards-table th {
+    background-color: transparent;
+    color: #333;
+    font-weight: bold;
+    padding-bottom: 0;
+  }
+
+  table.standards-table td {
+    padding-top: 0.25rem;
+  }
+}
+
+/* === Evidence Block Styles === */
+.evidence-block h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #003366;
+  margin-bottom: 0.5rem;
+}
+
+.evidence-block {
+  background: linear-gradient(135deg, #eaf7f5 0%, #e1f2f7 100%);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border: 1px solid #cbe7e5;
+}
+
+.evidence-block:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.evidence-block p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+/* === Toggle Button and Artefact Embed === */
+.artefact-view {
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+}
+
+button.toggle-artefact {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #2c3e50;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+button.toggle-artefact:hover {
+  background: #58bdaf;
+}
+
+/* === Meta Info (ULOs & GLOs) === */
+.meta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 1rem;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* === Evidence Card Wrapper === */
+.evidence-card {
+  padding: 2rem;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+  margin-bottom: 2.5rem;
+}
+
+.evidence-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.25rem;
+  color: #003366;
+}
+
+.descriptor {
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Descriptor text used in evidence cards for Standards 2–7.  The italic styling and deep colour
+   distinguish the official AITSL Graduate descriptor from the accompanying narrative. */
+.descriptor-text {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: #003366;
+  font-style: italic;
+}
+
+
+
+/* === Responsive Layout for Narrow Screens === */
+@media (max-width: 600px) {
+  .standards-nav {
+    flex-direction: column;
+    gap: 0.75rem;
+    text-align: center;
+  }
+}
+
+/* === Footer Gap Fixes === */
+main {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.content-container:last-child {
+  margin-bottom: 1.0rem;
+  padding-bottom: 1.0rem;
+}
+
+
+.evidence-card:last-of-type {
+  margin-bottom: 1rem; /* reduce spacing below last card */
+}
+/* === Standards Navigation Bar === */
+.main-nav {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  width: 100%;
+  background: #d1ecf2;
+  border-bottom: 2px solid #aacfd1;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+  font-family: inherit;
+  padding: 0;
+  margin-bottom: 2rem;
+
+  /* Only round the bottom corners */
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-bottom-left-radius: 0.75rem;
+  border-bottom-right-radius: 0.75rem;
+}
+
+.main-nav .content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Base list styling */
+.nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+}
+
+/* Top-level list items */
+.nav-list > li {
+  position: relative;
+  margin-right: 1rem;
+}
+
+.nav-list > li:last-child {
+  margin-right: 0;
+}
+
+/* Top-level links */
+.nav-list > li > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0.8rem 1.2rem;
+  color: #2c3e50;
+  font-weight: 600;
+  text-decoration: none;
+  line-height: 1;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Visual cue for dropdowns */
+.nav-list > li.has-dropdown > a::after {
+  content: '▾';
+  display: inline-block;
+  margin-left: 0.3rem;
+  transition: transform 0.2s ease;
+}
+
+/* Rotate the arrow */
+.nav-list > li.has-dropdown:hover > a::after,
+.nav-list > li.has-dropdown:focus-within > a::after {
+  transform: rotate(-180deg);
+}
+
+/* Hover/focus states for top-level links */
+.nav-list > li > a:hover {
+  background: #f5fbfb;
+  color: #58bdaf;
+  border-color: #aacfd1;
+}
+
+.nav-list > li > a:focus {
+  outline: 2px solid #58bdaf;
+  outline-offset: 2px;
+  background: #e6f4f1;
+  color: #2c3e50;
+  border-color: #aacfd1;
+}
+
+/* Keep menu item highlighted */
+.nav-list > li:hover > a,
+.nav-list > li:focus-within > a {
+  background: #f5fbfb;
+  color: #58bdaf;
+  border-color: #aacfd1;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  border-bottom: none;
+}
+
+/* Dropdown menu container */
+.nav-list > li .dropdown {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  position: absolute;
+  top: calc(100% - 1px);
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #aacfd1;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-bottom-left-radius: 6px;
+  border-bottom-right-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+  z-index: 1000;
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/* Show dropdown on hover or focus */
+.nav-list > li:hover > .dropdown,
+.nav-list > li:focus-within > .dropdown {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+  border-top: none;
+}
+
+/* Dropdown list items */
+.nav-list > li .dropdown li {
+  list-style: none;
+}
+
+/* Dropdown links */
+.nav-list > li .dropdown li a {
+  display: block;
+  padding: 0.6rem 1rem;
+  color: #2c3e50;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-list > li .dropdown li:last-child a {
+  border-bottom: none;
+}
+
+.nav-list > li .dropdown li a:hover,
+.nav-list > li .dropdown li a:focus {
+  background: #f2f6f7;
+  color: #58bdaf;
+}
+/*************** Standards Page Navigation ***************/
+.standards-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  background: #d1ecf2;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  font-family: inherit;
+  padding: 0.8rem 1.2rem;
+  margin-top: -1rem;
+  margin-bottom: 2rem;
+  border-radius: 0.75rem;
+}
+
+.standards-nav .nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.2rem;
+  background: #ffffff;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: #2c3e50;
+  font-weight: 600;
+  text-decoration: none;
+  line-height: 1;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.standards-nav .nav-link:hover,
+.standards-nav .nav-link:focus {
+  background: #f5fbfb;
+  color: #58bdaf;
+  border-color: #aacfd1;
+}
+

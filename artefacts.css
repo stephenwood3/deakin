@@ -1,0 +1,71 @@
+/* ===================================================
+   ARTEFACTS STYLESHEET
+   This file contains styles specifically for artefact
+   grid tiles and associated layout formatting.
+=================================================== */
+
+
+/*************** ARTEFACT SECTION HEADING ***************/
+#artefacts h2 {
+  font-size: 1.5rem;
+  margin: 2rem 0 1rem;
+  color: #2c3e50;
+  border-left: 4px solid #58bdaf;
+  padding-left: 1rem;
+}
+
+
+/*************** ARTEFACT GRID GROUPING ***************/
+.standards-group h3 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  color: #58bdaf;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+
+/*************** ARTEFACT TILE GRID ***************/
+.standards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.standard-tile {
+  flex: 1 1 calc(33.333% - 1rem);
+  padding: 1.2rem;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  border: 2px solid transparent;
+  background-color: #f9f9f9;
+}
+
+.standard-tile:hover {
+  transform: translateY(-3px);
+  border-color: #58bdaf;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/*************** ARTEFACT TILE TYPES ***************/
+.tile-artefact {
+  background-color: #fdf3e7;
+  color: #7c4c00;
+}
+
+.tile-artefact:hover {
+  background-color: #fbe9d6;
+  color: #5e3800;
+}
+
+/*************** ARTEFACT RESPONSIVE LAYOUT ***************/
+@media (max-width: 768px) {
+  .standard-tile {
+    flex: 1 1 100%;
+  }
+} 
